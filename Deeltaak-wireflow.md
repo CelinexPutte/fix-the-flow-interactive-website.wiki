@@ -1,5 +1,3 @@
-# Wireflow
-<!-- Geef je opdracht een titel en schrijf in één zin wat het is -->
 Je leert hoe je de User Flow kan tekenen in een Wireflow.
 
 ## Gebruiker
