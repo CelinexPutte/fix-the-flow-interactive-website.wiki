@@ -10,4 +10,7 @@ Als gebruiker wil ik een Smart Zone kunnen reserveren, zodat ik zeker weet dat i
 
 ## Wireflow
 <!-- Toon de wireflow -->
-![20221205_132517](https://user-images.githubusercontent.com/112859814/206126676-fa6b3ecd-98e8-4390-947e-9f4da42371fc.jpg)
+![20221209_090718](https://user-images.githubusercontent.com/112859814/209231330-4ff0bc95-77fe-4ced-96a7-d1f5982ba3ad.jpg)
+
+
+
