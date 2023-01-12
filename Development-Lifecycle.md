@@ -4,7 +4,7 @@ Als eerste ben ik gaan bedenken welke gegevens nodig zijn om een reservering te 
 
 # Ontwerpen
 ## Wireflow
-Deze keer ben ik mobile first gaan werken (ik ben uiteindelijk vergeten een schets te maken voor de laptop versie). Ik heb niet echt een aparte eerste schets gemaakt, aangezien we meteen een wireflow gingen schetsen. Meer daarover staat in de deeltaak. Hier is mijn wireflow met de userflow:
+Deze keer ben ik mobile first gaan werken (ik ben uiteindelijk vergeten een schets te maken voor de laptop versie). Ik heb niet echt een aparte eerste schets gemaakt, aangezien we meteen een wireflow gingen schetsen. Meer daarover staat onder het kopje 'Deeltaak wireflow'. Hier is mijn wireflow met de userflow:
 
 <img src=https://user-images.githubusercontent.com/112859814/209219725-7fcde478-52d6-45a8-8f1a-34fdd42a5a02.jpg alt="">
 
