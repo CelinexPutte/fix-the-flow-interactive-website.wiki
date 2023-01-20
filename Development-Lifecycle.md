@@ -69,4 +69,4 @@ Tijdens het testen kwam ik er achter dat bepaalde input velden er anders uitzage
 
 Ook ging het fout als je het formulier wilde versturen met de pop-up. Waarschijnlijk omdat er twee functies op 1 knop zitten. Voor nu heb ik even een aparte knop gemaakt voor de pop-up zodat het idee wel zichtbaar is.
 
-De user test moet ik nog doen.
+Wegens persoonlijke omstandigheden heb ik helaas geen user test kunnen doen.
